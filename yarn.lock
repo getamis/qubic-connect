@@ -3544,6 +3544,17 @@
     schema-utils "^3.0.0"
     source-map "^0.7.3"
 
+"@qubic-connect/detect-iab@1.2.4":
+  version "1.2.4"
+  resolved "https://registry.yarnpkg.com/@qubic-connect/detect-iab/-/detect-iab-1.2.4.tgz#6cb4d6a13edd362355dc9758af7a76daf163b681"
+  integrity sha512-9TEDp0SyeIiORioUlEbqWhlYWQJwns1YFKAd+zjwIzVSNdgdfsTFGo6eGEwZ2zmajhyfh617VKOFctID02Lt7w==
+  dependencies:
+    "@qubic-js/detect-inapp" "^1.4.1"
+    clsx "^1.1.1"
+    jss "^10.9.0"
+    jss-preset-default "^10.9.0"
+    preact "^10.8.2"
+
 "@qubic-js/browser@2.0.5":
   version "2.0.5"
   resolved "https://registry.yarnpkg.com/@qubic-js/browser/-/browser-2.0.5.tgz#7ac35cdbbfd577246b5af29f2bcb0d1ac7d9c4c3"
@@ -9366,9 +9377,9 @@ http-proxy-agent@^5.0.0:
     debug "4"
 
 http-proxy-middleware@^2.0.3:
-  version "2.0.6"
-  resolved "https://registry.yarnpkg.com/http-proxy-middleware/-/http-proxy-middleware-2.0.6.tgz#e1a4dd6979572c7ab5a4e4b55095d1f32a74963f"
-  integrity sha512-ya/UeJ6HVBYxrgYotAZo1KvPWlgB48kUJLDePFeneHsVujFaW5WNj2NgWCAE//B1Dl02BIfYlpNgBy8Kf8Rjmw==
+  version "2.0.12"
+  resolved "https://registry.yarnpkg.com/http-proxy-middleware/-/http-proxy-middleware-2.0.12.tgz#8701838e1495d854fa1f77e368697da32349402d"
+  integrity sha512-XlshaD1JTph+1Itj2B+m+zrVaMKmdYkE+452U+scHCsQgL2eXpjGliTmHLZi8Ly5/w86IC9ZGrOYTuzTyUMxAg==
   dependencies:
     "@types/http-proxy" "^1.17.8"
     http-proxy "^1.18.1"
