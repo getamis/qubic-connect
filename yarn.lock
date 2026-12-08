@@ -3544,6 +3544,17 @@
     schema-utils "^3.0.0"
     source-map "^0.7.3"
 
+"@qubic-connect/detect-iab@1.2.4":
+  version "1.2.4"
+  resolved "https://registry.yarnpkg.com/@qubic-connect/detect-iab/-/detect-iab-1.2.4.tgz#6cb4d6a13edd362355dc9758af7a76daf163b681"
+  integrity sha512-9TEDp0SyeIiORioUlEbqWhlYWQJwns1YFKAd+zjwIzVSNdgdfsTFGo6eGEwZ2zmajhyfh617VKOFctID02Lt7w==
+  dependencies:
+    "@qubic-js/detect-inapp" "^1.4.1"
+    clsx "^1.1.1"
+    jss "^10.9.0"
+    jss-preset-default "^10.9.0"
+    preact "^10.8.2"
+
 "@qubic-js/browser@2.0.5":
   version "2.0.5"
   resolved "https://registry.yarnpkg.com/@qubic-js/browser/-/browser-2.0.5.tgz#7ac35cdbbfd577246b5af29f2bcb0d1ac7d9c4c3"
@@ -6734,9 +6745,9 @@ cross-fetch@^3.1.4, cross-fetch@^3.1.5:
     node-fetch "^2.6.12"
 
 cross-spawn@^7.0.0, cross-spawn@^7.0.2, cross-spawn@^7.0.3:
-  version "7.0.3"
-  resolved "https://registry.yarnpkg.com/cross-spawn/-/cross-spawn-7.0.3.tgz#f73a85b9d5d41d045551c177e2882d4ac85728a6"
-  integrity sha512-iRDPJKUPVEND7dHPO8rkbOnPpyDygcDFtWjpeWNCgy8WP2rXcxXL8TskReQl6OrB2G7+UJrags1q15Fudc7G6w==
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/cross-spawn/-/cross-spawn-7.1.2.tgz#3e2739b30512a074fd9d40681f087ec1dc961f43"
+  integrity sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==
   dependencies:
     path-key "^3.1.0"
     shebang-command "^2.0.0"
