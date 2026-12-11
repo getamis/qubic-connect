@@ -3544,6 +3544,17 @@
     schema-utils "^3.0.0"
     source-map "^0.7.3"
 
+"@qubic-connect/detect-iab@1.2.4":
+  version "1.2.4"
+  resolved "https://registry.yarnpkg.com/@qubic-connect/detect-iab/-/detect-iab-1.2.4.tgz#6cb4d6a13edd362355dc9758af7a76daf163b681"
+  integrity sha512-9TEDp0SyeIiORioUlEbqWhlYWQJwns1YFKAd+zjwIzVSNdgdfsTFGo6eGEwZ2zmajhyfh617VKOFctID02Lt7w==
+  dependencies:
+    "@qubic-js/detect-inapp" "^1.4.1"
+    clsx "^1.1.1"
+    jss "^10.9.0"
+    jss-preset-default "^10.9.0"
+    preact "^10.8.2"
+
 "@qubic-js/browser@2.0.5":
   version "2.0.5"
   resolved "https://registry.yarnpkg.com/@qubic-js/browser/-/browser-2.0.5.tgz#7ac35cdbbfd577246b5af29f2bcb0d1ac7d9c4c3"
@@ -16489,9 +16500,9 @@ webidl-conversions@^6.1.0:
   integrity sha512-qBIvFLGiBpLjfwmYAaHPXsn+ho5xZnGvyGvsarywGNc8VyQJUMHJ8OBKGGrPER0okBeMDaan4mNBlgBROxuI8w==
 
 webpack-dev-middleware@^5.3.1:
-  version "5.3.3"
-  resolved "https://registry.yarnpkg.com/webpack-dev-middleware/-/webpack-dev-middleware-5.3.3.tgz#efae67c2793908e7311f1d9b06f2a08dcc97e51f"
-  integrity sha512-hj5CYrY0bZLB+eTO+x/j67Pkrquiy7kWepMHmUMoPsmcUaeEnQJqFzHJOyxgWlq746/wUuA64p9ta34Kyb01pA==
+  version "5.3.4"
+  resolved "https://registry.yarnpkg.com/webpack-dev-middleware/-/webpack-dev-middleware-5.3.4.tgz#eb7b39281cbce10e104eb2b8bf2b63fce49a3517"
+  integrity sha512-BVdTqhhs+0IfoeAf7EoH5WE+exCmqGerHfDM0IL096Px60Tq2Mn9MAbnaGUe6HiMa41KMCYF19gyzZmBcq/o4Q==
   dependencies:
     colorette "^2.0.10"
     memfs "^3.4.3"
